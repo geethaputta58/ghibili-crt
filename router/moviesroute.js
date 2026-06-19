@@ -2,7 +2,7 @@ const {addmovie,getall,getbyid} = require("../controller/moviesController")
 const express = require("express")
 const router = express.Router()
 const multer = require("multer")
-const auth = require('../middleware/authMiddleware')
+const auth = require('../middleware/authmiddleware')
 
 const storage = multer.diskStorage({
     destination:(req,file,cb)=>{
