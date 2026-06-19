@@ -2,7 +2,7 @@ require('dotenv').config()
 const express = require('express');
 const app = express()
 const connectdb = require('./config/db')
-const authroute = require('./router/authRouter');
+const authroute = require('./router/authrouter');
 const moviesroute = require('./router/moviesroute');
 
 app.use(express.json())
